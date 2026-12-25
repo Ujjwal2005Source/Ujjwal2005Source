@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **ujjwalsingh685868@gmail.com** For Collaborati. 😊😊
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Gen Ai,Cloud,Iot
 - 📫 **How to reach me:** Ujjwalsingh685868@gmail.com
-- 😄 **Pronouns:** Imran Sir
+
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
   ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=alamimran613&theme=radical&no-frame=false&no-bg=false&margin-w=4)
